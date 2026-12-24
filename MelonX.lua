@@ -119,6 +119,11 @@ end
 -- UI/Window
 -- ============================================================
 local UserInputService = game:GetService("UserInputService")
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local Workspace = game:GetService("Workspace")
+local Lighting = game:GetService("Lighting")
+local TweenService = game:GetService("TweenService")
 
 local Window = {}
 Window.__index = Window
@@ -473,10 +478,6 @@ end
 -- ============================================================
 -- Features/ESP
 -- ============================================================
-local Players = game:GetService("Players")
-local RunService = game:GetService("RunService")
-local Workspace = game:GetService("Workspace")
-
 local ESP = {}
 ESP.__index = ESP
 
@@ -951,8 +952,6 @@ end
 -- ============================================================
 -- Features/Visuals
 -- ============================================================
-local Lighting = game:GetService("Lighting")
-
 local Visuals = {}
 Visuals.__index = Visuals
 
@@ -1214,8 +1213,6 @@ end
 -- ============================================================
 -- Features/CustomHUD
 -- ============================================================
-local TweenService = game:GetService("TweenService")
-
 local HUD = {}
 HUD.__index = HUD
 
@@ -1523,7 +1520,6 @@ esp:Start()
 aim:Start()
 silent:Start()
 
--- HUD и Hotbar — создаём ДО окна, чтобы колбэки их видели
 local hud = HUD.new({})
 local hotbar = Hotbar.new({
     OnShipmentsPressed = function() end,
